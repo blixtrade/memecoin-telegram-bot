@@ -1,0 +1,49 @@
+{
+  "name": "memecoin-telegram-bot",
+  "version": "1.0.0",
+  "description": "Memecoin Telegram bot you can run in a minute: /price, /safety, /holders, /dev and /new for any Solana or pump.fun coin, right in your group chat. Zero dependencies. memecoinapi.com",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "memecoin-telegram-bot": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "web3",
+    "telegram-bot",
+    "telegram",
+    "crypto-bot",
+    "memecoin-bot",
+    "rug-check",
+    "token-holders",
+    "pumpfun-api",
+    "nodejs",
+    "bot",
+    "trading-bot",
+    "alerts"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/memecoin-telegram-bot.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

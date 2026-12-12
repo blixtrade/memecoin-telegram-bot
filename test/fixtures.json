@@ -1,0 +1,253 @@
+{
+  "price": {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "price_usd": 0.00001844809995108836,
+    "price_sol": 2.6199105e-7,
+    "price_change_24h_pct": 504.84,
+    "liquidity_usd": 3550.82,
+    "launchpad": "pump.fun",
+    "sol_usd": 70.415,
+    "source": "Jupiter's public price API."
+  },
+  "safety": {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "name": "NELSON",
+    "symbol": "NELSON",
+    "price_usd": 0.00001402,
+    "market_cap_usd": 14005,
+    "liquidity_usd": 7108.78,
+    "volume_24h_usd": 49698.59,
+    "created_at": "2026-11-28T17:57:38.000Z",
+    "stage": "graduated",
+    "progress_pct": 100,
+    "logo": "https://cdn.dexscreener.com/cms/images/Qq8xJ5R_Ax3mOd-G?width=800&height=800&quality=95&format=auto",
+    "curve": "Hcub6Jvhba66sp7RYYUdFQixtYwoWGWfz5P4DMR2HWYH",
+    "pair": "2tRUjxHZpDRy87gNeSjxzTvk84SDnQkVcXqGzY8RatCv",
+    "dex": "pumpswap",
+    "score": 77,
+    "confidence": "normal",
+    "confidence_means": "the main facts were read; the score is the model's calibrated read plus the rule penalties below",
+    "verdict": "be careful",
+    "reasons": [
+      {
+        "fact": "Nobody can print more tokens (mint authority removed)",
+        "good": true
+      },
+      {
+        "fact": "Nobody can freeze your tokens",
+        "good": true
+      },
+      {
+        "fact": "Trades in a PumpSwap pool with $7,109 of liquidity",
+        "good": true
+      }
+    ],
+    "blind": [
+      "the whole launch block (too many transactions to read them all)"
+    ],
+    "creator": "2QWRPi4ytjCnBpu1wm3RTMa1KcAdoDYWtQkTXa8d9R31",
+    "holding": {
+      "holders": 210,
+      "top_10_pct": 25.03,
+      "creator_pct": 0,
+      "bundled_wallets": 0,
+      "next_block_wallets": 0
+    },
+    "creator_record": {
+      "launches": 0,
+      "graduated": 0,
+      "at_zero": 0,
+      "at_zero_means": "still on its curve with under 0.05 SOL in it, more than 30 minutes after launch (nobody is buying)"
+    },
+    "score_breakdown": {
+      "model_score": 80,
+      "adjustments": [
+        {
+          "fact": "This is the creator's first pump.fun coin: no record to judge them by",
+          "points": -3
+        }
+      ],
+      "note": "Score = the model's chance that you can still sell later (0-99), minus points for facts the model was not trained on: who can print or freeze tokens, who holds it, launch-block bundles, pool depth, how new the coin is."
+    },
+    "model": {
+      "predicts": "whether the coin becomes impossible to sell (the pool was emptied and the position could not be sold)",
+      "built_at": "2026-11-28T08:00:28.136Z",
+      "auc": 0.913,
+      "band": {
+        "from_pct": 0,
+        "to_pct": 20,
+        "coins": 9996,
+        "could_not_sell_pct": 3.5
+      },
+      "measured": "Of the 9,996 coins the model scored between 0 % and 20 % risk, 3.5 % could not be sold later.",
+      "without": [
+        "how much attention it got (how many people were trading it when it was judged)",
+        "what kind of coin it is (its theme, and how much of a story is behind it)",
+        "whether a source post is attached, and how often this creator attaches one"
+      ],
+      "p_unsellable": 0.195,
+      "p_unsellable_means": "the model's calibrated chance, 0.01-0.99, that this coin becomes impossible to sell"
+    },
+    "stage_means": {
+      "curve": "still in pump.fun's launch phase: buyers trade against the coin's own curve, and you sell back to it",
+      "near_graduation": "80 %+ of the launch curve is sold; the coin is about to get a real pool",
+      "graduated": "finished the launch curve and now trades in a real pool (PumpSwap)"
+    }
+  },
+  "holders-top": {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "name": "NELSON",
+    "symbol": "NELSON",
+    "price_usd": 0.00001492,
+    "market_cap_usd": 14899,
+    "liquidity_usd": 7379.06,
+    "volume_24h_usd": 69911.36,
+    "created_at": "2026-11-28T17:57:38.000Z",
+    "stage": "graduated",
+    "progress_pct": 100,
+    "image": "https://cdn.dexscreener.com/cms/images/Qq8xJ5R_Ax3mOd-G?width=800&height=800&quality=95&format=auto",
+    "pair": "2tRUjxHZpDRy87gNeSjxzTvk84SDnQkVcXqGzY8RatCv",
+    "dex": "pumpswap",
+    "supply": 936421141.352601,
+    "dev": "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+    "dev_wallets": [
+      "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+      "2QWRPi4ytjCnBpu1wm3RTMa1KcAdoDYWtQkTXa8d9R31"
+    ],
+    "holders": [
+      {
+        "rank": 1,
+        "wallet": "2tRUjxHZpDRy87gNeSjxzTvk84SDnQkVcXqGzY8RatCv",
+        "token_account": "5huFXnYJLsAysv3zCqQLPHNAriBMpAFAMQn7NCawhUri",
+        "amount": 297580520,
+        "pct": 31.78,
+        "is_curve": false,
+        "is_pool": true,
+        "is_dev": false,
+        "label": "pumpswap pool"
+      },
+      {
+        "rank": 2,
+        "wallet": "DAEdBmTPEKM6xkwfzC3d411QUe6coKpkND6UURa4CvHC",
+        "token_account": "8QkMphCucYt1T3kJRiKerbKsucuhy8mGpwPqEKbMTXHT",
+        "amount": 31188468,
+        "pct": 3.33,
+        "is_curve": false,
+        "is_pool": false,
+        "is_dev": false,
+        "label": null
+      },
+      {
+        "rank": 3,
+        "wallet": "argBY3beN7VRYuDCiwktZ9sDSG3UncrpzSwjQ83pwER",
+        "token_account": "XAs8eakZndcDTBNQMkFxRGsBqmLfptx65qykgeuVjXA",
+        "amount": 29864072,
+        "pct": 3.19,
+        "is_curve": false,
+        "is_pool": false,
+        "is_dev": false,
+        "label": null
+      },
+      {
+        "rank": 4,
+        "wallet": "ELj5RdRsq31h8qvNhtaq1nWJkLFf1G5gL5XVTinj1DoS",
+        "token_account": "AtP4FGeFQK6fjshU3cBdYrHsYmVHjnsmuf8EvFAkgBTb",
+        "amount": 28774785,
+        "pct": 3.07,
+        "is_curve": false,
+        "is_pool": false,
+        "is_dev": false,
+        "label": null
+      }
+    ],
+    "count": 20,
+    "holders_total": 216,
+    "top10_pct": 26.94,
+    "top20_pct": 39.69,
+    "dev_pct": 0,
+    "curve_pct": 0,
+    "pools_pct": 31.78,
+    "note": "The 20 largest token accounts read on chain, each as a % of total supply. The bonding curve and pools are flagged and left out of top10_pct / top20_pct. dev_wallets are the deployer (Jupiter's record) and the wallet the pump.fun curve pays creator fees to; a dev below the top 20 shows as dev_pct 0."
+  },
+  "coin-creator": {
+    "mint": "8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump",
+    "creator": "AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv",
+    "fee_recipient": "2QWRPi4ytjCnBpu1wm3RTMa1KcAdoDYWtQkTXa8d9R31",
+    "launches": 1,
+    "graduations": 1,
+    "graduation_rate_pct": 100,
+    "creator_pct_now": null,
+    "launchpad": "pump.fun",
+    "read_from": "the pump.fun curve (creator) and Jupiter (their record)",
+    "more": "/v1/memecoin/creator/AEjQP2gxyVrrtJqUw5dCoNLgfjXhoTreJY8sTKar6dPv"
+  },
+  "launches": {
+    "launches": [
+      {
+        "mint": "8zXxDBXJ88eJrKU6SN7ASuviGXnUTpV456tZex9Upump",
+        "name": "Debt Dog",
+        "symbol": "DEBTDOG",
+        "price_usd": 0.000006608433,
+        "market_cap_usd": 6608,
+        "liquidity_usd": 1758,
+        "volume_24h_usd": null,
+        "created_at": "2026-11-28T20:11:26.000Z",
+        "stage": "curve",
+        "progress_pct": 61.4,
+        "logo": null,
+        "curve": "3uubL2NJ11EtbBCcUcvot7zfr6PcJZ7vWgxLBD1xJVNY",
+        "pair": null,
+        "creator": "2Jkx165HLwRRRTtQKaF3ruMPHhSFN2cfMhndEGCP44tN",
+        "creator_bought_sol": 1.41,
+        "metadata_uri": "https://ipfs.io/ipfs/bafkreiejci4mmbtz7n6jvut36krc5kqlbh4bxztou454hqm3phkb4kmizq",
+        "signature": "5mR9uFqkjPbHiF6J4b2ggSa77P1tiGV7XMNU2WwBYYEDgbRWPJ9EsJQUza2xQYGHmEqXhiHhBXN67mtaqPHBCPcc"
+      },
+      {
+        "mint": "6Qsn6osXwShUYaqVqXGG7it27G29Ebc4HrcxisZRpump",
+        "name": "HOLIDAYPAY",
+        "symbol": "$HPAY",
+        "price_usd": 0.000001970251,
+        "market_cap_usd": 1970,
+        "liquidity_usd": 0,
+        "volume_24h_usd": null,
+        "created_at": "2026-11-28T20:11:24.000Z",
+        "stage": "curve",
+        "progress_pct": 0,
+        "logo": null,
+        "curve": "EMDvguD9fpq3UJptFtRsHSeX8fDBNCzDAsn77Hfpntop",
+        "pair": null,
+        "creator": "254pj9Vrk29LW9nLYjyWfULKWvuTibVuHZfeaiW4mU3y",
+        "creator_bought_sol": 0.01,
+        "metadata_uri": "https://ipfs.io/ipfs/QmcVeVsgpqLsVVp9UwQ7XS9EWcauzaHzGSFHLJrW5Q3aJQ",
+        "signature": "4V2vis33tKWvBMZnD3au9Su7NFd89HnnRwRV5C4wk7DASTb4iMaZ2zhSA4krnLyKU8vYdZxTAcewGB8hGFnXvphR"
+      },
+      {
+        "mint": "FgpgEKXQH8smb12HQ8rJhjendG7hxXfrWGG8BKzYpump",
+        "name": ",chj",
+        "symbol": "ch,",
+        "price_usd": 0.000005041086,
+        "market_cap_usd": 5041,
+        "liquidity_usd": 1268,
+        "volume_24h_usd": null,
+        "created_at": "2026-11-28T20:11:23.000Z",
+        "stage": "curve",
+        "progress_pct": 50.7,
+        "logo": null,
+        "curve": "ByU5g3kTPcY8ksNxZix4WzkfayMQ7VhrZyBy3XJbTuFH",
+        "pair": null,
+        "creator": "Dv7Ht819kes82ry8eoBa3XMzN4Lv1F5oShzWHZVakkCu",
+        "creator_bought_sol": 0.4,
+        "metadata_uri": "https://ipfs.io/ipfs/bafkreihxcvnc3q74uleqsxlheikinr65kmz5zjujqfteirplawztneial4",
+        "signature": "5dRD9aSajAgVgwgibVDZLt9rC15fWd3VtqyxBW1zrpxutCVjX17ekR8MzPC6TouMo4yRsVqcni9FVgBTNm85Rbe"
+      }
+    ],
+    "count": 5,
+    "sol_usd": 70.445,
+    "stage_means": {
+      "curve": "still in pump.fun's launch phase: buyers trade against the coin's own curve, and you sell back to it",
+      "near_graduation": "80 %+ of the launch curve is sold; the coin is about to get a real pool",
+      "graduated": "finished the launch curve and now trades in a real pool (PumpSwap)"
+    },
+    "source": "The pump.fun program read on chain through Solana RPC; prices, logos and volume from DexScreener where it lists the coin."
+  }
+}
