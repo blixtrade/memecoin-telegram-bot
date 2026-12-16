@@ -24,22 +24,49 @@ export async function reply(text) {
 }
 
 /** Long-poll Telegram and answer every command. */
-export async function start({ token = process.env.TELEGRAM_BOT_TOKEN, once = false } = {}) {
+export async function start({ token = process.env.TELEGRAM_BOT_TOKEN, once = false, retryDelayMs = 5000, signal } = {}) {
   if (!token) throw new Error('Set TELEGRAM_BOT_TOKEN (make a bot with @BotFather).');
-  const tg = (method, body) => fetch('https://api.telegram.org/bot' + token + '/' + method, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) }).then((r) => r.json());
+  const tg = async (method, body) => {
+    const r = await fetch('https://api.telegram.org/bot' + token + '/' + method, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify(body),
+    });
+    if (!r.ok) {
+      let detail = '';
+      try { detail = (await r.json())?.description || ''; } catch { /* non-JSON error body */ }
+      throw new Error(`Telegram ${method} failed: HTTP ${r.status}${detail ? ' ' + detail : ''}`);
+    }
+    return r.json();
+  };
   let offset = 0;
-  for (;;) {
-    const u = await tg('getUpdates', { offset, timeout: once ? 0 : 30 });
+  while (!signal?.aborted) {
+    let u;
+    try {
+      u = await tg('getUpdates', { offset, timeout: once ? 0 : 30 });
+    } catch (e) {
+      console.error('Telegram getUpdates error:', e?.message || e);
+      if (once) throw e;
+      await sleep(retryDelayMs);
+      continue;
+    }
     for (const up of u.result || []) {
       offset = up.update_id + 1;
       const msg = up.message || up.channel_post;
       if (!msg?.text) continue;
       let text;
       try { text = await reply(msg.text); } catch (e) { text = 'Error: ' + e.message; }
-      if (text) await tg('sendMessage', { chat_id: msg.chat.id, text, reply_to_message_id: msg.message_id, disable_web_page_preview: true });
+      if (text) {
+        try {
+          await tg('sendMessage', { chat_id: msg.chat.id, text, reply_to_message_id: msg.message_id, disable_web_page_preview: true });
+        } catch (e) {
+          console.error('Telegram sendMessage error:', e?.message || e);
+          if (once) throw e;
+        }
+      }
     }
     if (once) return;
-    if (!u.ok) await sleep(5000);
+    if (!u.ok) await sleep(retryDelayMs);
   }
 }
 
