@@ -7,13 +7,13 @@ Memecoin Telegram bot you can run in a minute: /price, /safety, /holders, /dev a
   &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
 </p>
 
-![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![npm version](https://img.shields.io/npm/v/memecoin-telegram-bot?color=14f195)](https://www.npmjs.com/package/memecoin-telegram-bot) [![npm downloads](https://img.shields.io/npm/dm/memecoin-telegram-bot)](https://www.npmjs.com/package/memecoin-telegram-bot) ![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 ## Quick start
 
 ```bash
 export MEMECOINAPI_KEY=c2a_your_key        # PowerShell: $env:MEMECOINAPI_KEY="c2a_your_key"
-TELEGRAM_BOT_TOKEN=123:abc npx github:blixtrade/memecoin-telegram-bot
+TELEGRAM_BOT_TOKEN=123:abc npx memecoin-telegram-bot
 ```
 
 Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Calls cost a fraction of a cent each from prepaid credit; see [pricing](https://memecoinapi.com/pricing).
@@ -27,7 +27,7 @@ Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Calls cost
 ```bash
 export TELEGRAM_BOT_TOKEN=123456:ABC...
 export MEMECOINAPI_KEY=c2a_your_key
-npx github:blixtrade/memecoin-telegram-bot
+npx memecoin-telegram-bot
 ```
 
 Add the bot to a group, or message it directly. Each command costs a fraction of a cent from your memecoinapi credit.
@@ -48,7 +48,7 @@ Holders 216, top 10 hold 26.94%, dev 0%
 ## Use it from Node
 
 ```bash
-npm install github:blixtrade/memecoin-telegram-bot
+npm install memecoin-telegram-bot
 ```
 
 ```js
