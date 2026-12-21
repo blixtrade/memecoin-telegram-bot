@@ -84,3 +84,4 @@ test('survives transient sendMessage failure and rethrows when once is true', as
     console.error = originalError;
   }
 });
+import './version.test.js';
