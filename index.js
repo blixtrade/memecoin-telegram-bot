@@ -14,7 +14,12 @@ export async function reply(text) {
   const cmd = (raw || '').split('@')[0].toLowerCase();
   if (!cmd.startsWith('/')) return null;
   if (cmd === '/start' || cmd === '/help') return HELP;
-  if (cmd === '/new') { const d = await call('/v1/memecoin/launches', { query: { limit: 8 } }); return 'Newest pump.fun launches:\n' + d.launches.map((t) => (t.symbol || '?') + '  ' + usd(t.market_cap_usd) + '  ' + t.mint).join('\n'); }
+  if (cmd === '/new') {
+    const d = await call('/v1/memecoin/launches', { query: { limit: 8 } });
+    const launches = Array.isArray(d?.launches) ? d.launches : [];
+    if (!launches.length) return 'No recent pump.fun launches found.';
+    return 'Newest pump.fun launches:\n' + launches.map((t) => (t.symbol || '?') + '  ' + usd(t.market_cap_usd) + '  ' + t.mint).join('\n');
+  }
   if (!arg) return 'Add a coin address, like: ' + cmd + ' <mint>';
   if (cmd === '/price') { const d = await call(M(arg) + '/price'); return usd(d.price_usd) + ' (' + pct(d.price_change_24h_pct) + ' 24h), liquidity ' + usd(d.liquidity_usd); }
   if (cmd === '/safety') { const d = await call(M(arg) + '/safety'); return (d.symbol ? '$' + d.symbol + ' ' : '') + 'safety ' + d.score + '/99: ' + d.verdict + '\n' + (d.reasons || []).map((r) => (r.good ? 'OK  ' : '!!  ') + r.fact).join('\n'); }

@@ -85,3 +85,21 @@ test('survives transient sendMessage failure and rethrows when once is true', as
   }
 });
 import './version.test.js';
+
+for (const [description, data] of [['empty', { launches: [] }], ['missing', {}]]) {
+  test(`/new handles an ${description} launch list`, async () => {
+    const originalFetch = globalThis.fetch;
+    let calls = 0;
+    globalThis.fetch = async (url) => {
+      assert.equal(new URL(String(url)).pathname, '/v1/memecoin/launches');
+      calls++;
+      return new Response(JSON.stringify({ data }), { status: 200 });
+    };
+    try {
+      assert.equal(await reply('/new'), 'No recent pump.fun launches found.');
+      assert.equal(calls, 1);
+    } finally {
+      globalThis.fetch = originalFetch;
+    }
+  });
+}
